@@ -106,7 +106,7 @@ So avoid:
 
 * Turning "Custodian" into a hierarchical title
 * Using labels to win arguments ("That's not a FACT!")
-* Creating too many categories or workflow steps
+* Reductionism is to reduce not to silo
 
 Keep it simple. The Grammar is a clarity tool, not a constitution in the legal sense.
 
